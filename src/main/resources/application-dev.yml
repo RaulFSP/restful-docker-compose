@@ -1,0 +1,8 @@
+spring:
+    datasource:
+        username: test
+        password: 123
+        url: jdbc:mysql://localhost:3307/db?createDatabaseIfNotExist=true&ssl=false
+    jpa:
+        hibernate:
+            ddl-auto: update
